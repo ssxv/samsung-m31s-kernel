@@ -70,7 +70,8 @@ Run the script
 
 ```
 cd /samsung-m31s-kernel/
-./build_kernel.sh
+# use this script
+./kernel.sh
 ```
 
 ## Output
